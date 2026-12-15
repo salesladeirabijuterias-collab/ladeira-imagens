@@ -1,0 +1,27 @@
+name: baixar-fotos-cp
+on:
+  push:
+    paths: ['cp/urls.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar
+        run: |
+          while read -r dest url; do
+            [ -z "$dest" ] && continue
+            [ -f "$dest" ] && continue
+            mkdir -p "$(dirname "$dest")"
+            curl -sfL --max-time 60 -o "$dest" "$url" || echo "falhou $url"
+          done < cp/urls.txt
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add cp
+          git diff --cached --quiet || git commit -m "fotos CP baixadas"
+          git push
