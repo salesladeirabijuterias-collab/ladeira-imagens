@@ -466,3 +466,15 @@ cp/site/034351M018_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3391613/03
 cp/site/034351M026_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3391634/034351M026.webp
 cp/site/034351M029_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3391638/034351M029.webp
 cp/site/036051103_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3391465/036051103.webp
+cp/site/910131249_0.jpg https://ladeira.vteximg.com.br/arquivos/ids/3288668/MEIA-PEROLA-PARA-COSTURA-08MM-EM-ABS-COM-500GR-249---MARROM-CLARO.jpg
+cp/site/910194545_0.jpg https://ladeira.vteximg.com.br/arquivos/ids/3335737/CORRENTE-DE-STRASS-JUNTA-SS85-EM-VIDRO-COM-100-METROS-545---DOURADO---LIGHT-TOPAZIO.jpg
+cp/site/910194545_1.jpg https://ladeira.vteximg.com.br/arquivos/ids/3335738/CORRENTE-DE-STRASS-JUNTA-SS85-EM-VIDRO-COM-100-METROS-545---DOURADO---LIGHT-TOPAZIO.jpg
+cp/site/910607073_0.jpg https://ladeira.vteximg.com.br/arquivos/ids/3278045/BICO-DE-PATO-RETANGULAR-32MM-EM-FERRO-COM-1000-PECAS-073---DOURADO-073.jpg
+cp/site/910607073_1.jpg https://ladeira.vteximg.com.br/arquivos/ids/3278046/BICO-DE-PATO-RETANGULAR-32MM-EM-FERRO-COM-1000-PECAS-073---DOURADO-073.jpg
+cp/site/910607073_2.jpg https://ladeira.vteximg.com.br/arquivos/ids/3278047/BICO-DE-PATO-RETANGULAR-32MM-EM-FERRO-COM-1000-PECAS-073---DOURADO-073.jpg
+cp/site/0000370610_0.jpg https://ladeira.vteximg.com.br/arquivos/ids/3389194/BOLA-SEXTAVADA-PASSANTE-14MM-EM-ACRILICO-COM-500GR-0610---BEGE-0610.jpg
+cp/site/002187001_0.jpg https://ladeira.vteximg.com.br/arquivos/ids/3325721/DADO-COM-STRASS-PASSANTE-08MM-EM-PLASTICO-COM-500G---001---CRISTAL-TRANSPARENTE-001.jpg
+cp/site/001819C003_0.jpg https://ladeira.vteximg.com.br/arquivos/ids/3328058/PINGENTE-GOTA-SEXTAVADO-18MM-EM-ACRILICO-COM-500GR-C003---ROSA-CLARO-C003.jpg
+cp/site/005120036_0.jpg https://ladeira.vteximg.com.br/arquivos/ids/3331333/PINGENTE-PIAO-40MM-EM-ACRILICO-COM-500GR-036---VERDE-036.jpg
+cp/site/910708622AB_0.jpg https://ladeira.vteximg.com.br/arquivos/ids/3278339/MEIA-PEROLA-PARA-COLAGEM-IRISADA-08MM-EM-ABS-COM-250G-622AB---VERDE-AGUA-A22.jpg
+cp/site/9109710001_0.jpg https://ladeira.vteximg.com.br/arquivos/ids/3368183/BOTAO-PEROLADO-IRISADO-12MM-250G-0001---BRANCO-0001.jpg
