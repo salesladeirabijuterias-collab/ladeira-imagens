@@ -453,3 +453,16 @@ cp/supcp/00147A050_3.jpg https://jobs.commerceplus.com.br/uploads/subproduto_fot
 cp/supcp/00147A050_4.jpg https://jobs.commerceplus.com.br/uploads/subproduto_fotoss/2_202407171051103157453_00147a0503.jpg
 cp/supcp/00147A050_5.jpg https://jobs.commerceplus.com.br/uploads/subproduto_fotoss/2_202407171051103157453_00147a0504.jpg
 cp/supcp/00147A050_6.jpg https://jobs.commerceplus.com.br/uploads/subproduto_fotoss/2_202407171051103157453_00147a0505.jpg
+cp/site/331552506_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3392625/331552506.webp
+cp/site/910730015_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3395156/910730015.webp
+cp/site/00147A050_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3395804/00147A050.webp
+cp/site/003538224_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3395370/003538224.webp
+cp/site/034348588_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3391655/034348588.webp
+cp/site/034348629_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3391659/034348629.webp
+cp/site/034350562_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3391533/034350562.webp
+cp/site/034351588_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3391573/034351588.webp
+cp/site/034351M015_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3391602/034351M015.webp
+cp/site/034351M018_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3391613/034351M018.webp
+cp/site/034351M026_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3391634/034351M026.webp
+cp/site/034351M029_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3391638/034351M029.webp
+cp/site/036051103_0.webp https://ladeira.vteximg.com.br/arquivos/ids/3391465/036051103.webp
